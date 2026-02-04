@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "nomultiplayerban",
+  "version": "${version}",
+  "name": "NoMultiplayerBan",
+  "description": "Mojang, please don't ban me :(",
+  "authors": [
+    "Lumine1909"
+  ],
+  "contact": {
+    "sources": "https://github.com/Lumine1909/NoMultiplayerBan"
+  },
+  "license": "GPLv3",
+  "environment": "client",
+  "mixins": [
+    "nomultiplayerban.mixins.json"
+  ]
+}
